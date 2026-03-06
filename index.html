@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Core Power Protein Shake Chocolate 26g 14oz 12 Pack – Premium Post Workout Protein Drink</title>
+<meta name="description" content="Buy Core Power Protein Shake Chocolate 26g Bottle 14oz 12 Pack. High-protein whey shake for muscle recovery, post-workout nutrition, and energy.">
+<style>
+body {font-family:'Helvetica Neue', Arial, sans-serif; background:#f4f4f4; color:#333; margin:0; padding:0; scroll-behavior:smooth;}
+.container {width:95%; max-width:1200px; margin:auto; padding:20px;}
+h1,h2,h3{color:#222; margin-bottom:15px;}
+p,li{margin-bottom:10px; line-height:1.6;}
+ul{list-style:none; padding-left:0;}
+button{background:#ff6600;color:white;padding:15px 25px;border:none;border-radius:8px;cursor:pointer;transition:0.3s;}
+button:hover{background:#e65c00;}
+a{text-decoration:none; color:white;}
+
+/* Sticky Floating Buy Button */
+.sticky-buy{position:fixed;bottom:20px;right:20px;z-index:999;box-shadow:0 5px 15px rgba(0,0,0,0.3);border-radius:10px;}
+
+/* Countdown */
+.countdown-banner{background:#ff6600;color:white;padding:15px;border-radius:8px;text-align:center;margin-bottom:20px;font-weight:bold;}
+
+/* Sections */
+.section{margin:50px 0;background:white;padding:30px;border-radius:12px;box-shadow:0 5px 20px rgba(0,0,0,0.05);}
+.section h2{margin-bottom:20px;}
+
+/* Carousel */
+.carousel{position:relative;overflow:hidden;border-radius:12px;margin-bottom:20px;}
+.carousel img{width:100%; display:none; transition:0.5s;}
+.carousel img.active{display:block;}
+.carousel-controls{position:absolute;top:50%;width:100%;display:flex;justify-content:space-between;transform:translateY(-50%);}
+.carousel-controls span{background:rgba(0,0,0,0.5); color:white;padding:10px;cursor:pointer;border-radius:50%;}
+
+/* FAQ */
+.faq-item{margin-bottom:15px;}
+.faq-question{font-weight:bold; cursor:pointer; background:#f0f0f0;padding:10px;border-radius:8px;}
+.faq-answer{display:none; padding:10px 15px;margin-top:5px; background:#fafafa; border-radius:8px;}
+
+/* Testimonial slider */
+.testimonials{position:relative;overflow:hidden; border-radius:12px; margin-bottom:30px; background:#fafafa; padding:20px;}
+.testimonial-slide{display:none;}
+.testimonial-slide.active{display:block;}
+.testimonial-content{font-style:italic; margin-bottom:10px;}
+.testimonial-author{font-weight:bold; text-align:right;}
+
+/* Frequently Bought Together */
+.fbt-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px;}
+.fbt-item{background:#fff;padding:15px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,0.05);text-align:center;}
+.fbt-item img{border-radius:8px;margin-bottom:10px;}
+
+/* Responsive */
+@media(max-width:768px){.section{padding:20px;}}
+</style>
+<script>
+// Countdown Timer
+function startCountdown(duration, display){
+    var timer=duration, hours, minutes, seconds;
+    setInterval(function(){
+        hours=Math.floor(timer/3600);
+        minutes=Math.floor((timer%3600)/60);
+        seconds=timer%60;
+        display.textContent=hours+"h "+minutes+"m "+seconds+"s";
+        if(--timer<0){timer=0;}
+    },1000);
+}
+
+// Carousel
+let currentIndex=0;
+function showSlide(index){
+    let slides=document.querySelectorAll('.carousel img');
+    slides.forEach((slide,i)=>{slide.classList.remove('active');});
+    slides[index].classList.add('active');
+}
+function nextSlide(){currentIndex=(currentIndex+1)%3; showSlide(currentIndex);}
+function prevSlide(){currentIndex=(currentIndex+2)%3; showSlide(currentIndex);}
+
+// FAQ toggle
+function toggleFaq(event){
+    let answer=event.currentTarget.nextElementSibling;
+    answer.style.display=answer.style.display==="block"?"none":"block";
+}
+
+// Testimonial slider
+let testimonialIndex=0;
+function showTestimonial(index){
+    let slides=document.querySelectorAll('.testimonial-slide');
+    slides.forEach((slide,i)=>slide.classList.remove('active'));
+    slides[index].classList.add('active');
+}
+function nextTestimonial(){testimonialIndex=(testimonialIndex+1)%3; showTestimonial(testimonialIndex);}
+
+window.onload=function(){
+    let countdownSeconds=24*60*60;
+    let display=document.querySelector('#countdown-timer');
+    startCountdown(countdownSeconds,display);
+
+    showSlide(currentIndex);
+    document.querySelector('.next').addEventListener('click',nextSlide);
+    document.querySelector('.prev').addEventListener('click',prevSlide);
+
+    document.querySelectorAll('.faq-question').forEach(q=>q.addEventListener('click',toggleFaq));
+
+    showTestimonial(testimonialIndex);
+    setInterval(nextTestimonial,5000); // Auto slide testimonials every 5 sec
+};
+</script>
+</head>
+<body>
+
+<!-- Sticky Floating Buy Button -->
+<div class="sticky-buy">
+  <a href="https://amzn.to/4cv2oeb" target="_blank"><button>Buy Now</button></a>
+</div>
+
+<div class="container">
+
+<!-- Countdown Banner -->
+<div class="countdown-banner" id="countdown-timer">Loading Timer...</div>
+
+<!-- Hero Section -->
+<section class="section" id="hero">
+  <h1>Core Power Protein Shake Chocolate 26g – Premium Post-Workout Recovery</h1>
+  <p>26g of high-quality whey protein per 14oz bottle to support <strong>muscle recovery, lean muscle growth, and daily protein intake</strong>. Perfect for athletes, gym-goers, and busy lifestyles.</p>
+  <div class="carousel">
+    <img src="https://i.ibb.co.com/93Bh0nY7/61-OYmn0h-WXL.jpg" class="active" alt="Core Power Chocolate Protein Shake Bottle">
+    <img src="https://i.ibb.co.com/VcHh8rMn/81-U1j-Ni3-BL-AC-SX679-PIbundle-12-Top-Right-0-0-SH20.jpg" alt="12 Pack Core Power Chocolate Protein Shake">
+    <img src="https://i.ibb.co.com/hRXZJ89r/81x2c-J1z7f-L-AC-SX679-1.jpg" alt="Close-up Core Power Protein Shake Bottle">
+    <div class="carousel-controls">
+      <span class="prev">&#10094;</span>
+      <span class="next">&#10095;</span>
+    </div>
+  </div>
+  <div class="cta"><a href="https://amzn.to/4cv2oeb" target="_blank"><button>Order Your 12-Pack Now</button></a></div>
+</section>
+
+
+<!-- Frequently Bought Together -->
+<section class="section" id="fbt">
+  <h2>Frequently Bought Together</h2>
+  <div class="fbt-grid">
+    <div class="fbt-item">
+      <img src="https://i.ibb.co.com/hRXZJ89r/81x2c-J1z7f-L-AC-SX679-1.jpg" alt="Core Power Chocolate 12-Pack">
+      <p>Core Power Chocolate Protein Shake 12-Pack</p>
+      <a href="https://amzn.to/4cv2oeb" target="_blank"><button>Buy Now</button></a>
+    </div>
+    <div class="fbt-item">
+      <img src="https://i.ibb.co.com/93Bh0nY7/61-OYmn0h-WXL.jpg" alt="Protein Bar Sample">
+      <p>High-Protein Snack Bar</p>
+      <a href="https://amzn.to/4cv2oeb" target="_blank"><button>Buy Now</button></a>
+    </div>
+    <div class="fbt-item">
+      <img src="https://i.ibb.co.com/VcHh8rMn/81-U1j-Ni3-BL-AC-SX679-PIbundle-12-Top-Right-0-0-SH20.jpg" alt="Protein Shaker Bottle">
+      <p>Reusable Protein Shaker Bottle</p>
+      <a href="https://amzn.to/4cv2oeb" target="_blank"><button>Buy Now</button></a>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" id="benefits">
+  <h2>Why Choose Core Power Chocolate Protein Shake 26g?</h2>
+  <p>Maximize your workouts and recovery with the delicious and convenient <strong>Core Power Chocolate Protein Shake 26g</strong>. Here’s why thousands of fitness enthusiasts trust it every day:</p>
+  <ul>
+    <li><strong>High-Quality Whey Protein:</strong> 26 grams per bottle to support muscle growth, recovery, and strength.</li>
+    <li><strong>Delicious Chocolate Flavor:</strong> Tastes like real chocolate milk—no artificial flavors.</li>
+    <li><strong>Ready-to-Drink Convenience:</strong> Perfect for on-the-go lifestyles; no mixing or cleanup required.</li>
+    <li><strong>Supports Post-Workout Recovery:</strong> Essential amino acids help repair muscles and reduce soreness.</li>
+    <li><strong>Lactose-Free Formula:</strong> Easy to digest for those sensitive to lactose.</li>
+    <li><strong>Gluten-Free & GMO-Free:</strong> Safe for gluten-free diets and free of genetically modified ingredients.</li>
+    <li><strong>Low Sodium & Natural Ingredients:</strong> Keeps your diet clean and supports heart health.</li>
+    <li><strong>Kosher Certified:</strong> Suitable for kosher diets for dietary compliance.</li>
+    <li><strong>Versatile for Daily Nutrition:</strong> Use as a meal supplement, snack replacement, or anytime protein boost.</li>
+    <li><strong>Trusted Brand by The Coca-Cola Company:</strong> Ensures quality and consistency.</li>
+    <li><strong>Shelf-Stable & Long-Lasting:</strong> 270-day shelf life for convenient stock-up.</li>
+    <li><strong>Achieve Fitness Goals:</strong> Ideal for weight management, lean muscle building, and post-workout recovery.</li>
+  </ul>
+  <div class="cta">
+    <a href="https://amzn.to/4cv2oeb" target="_blank"><button>Order Your Core Power Protein Shake Now</button></a>
+  </div>
+</section>
+
+<!-- Testimonial Slider -->
+<section class="section" id="testimonials">
+  <h2>What Customers Are Saying</h2>
+  <div class="testimonials">
+    <div class="testimonial-slide active">
+      <p class="testimonial-content">"Tastes amazing and really helps with my post-workout recovery!"</p>
+      <p class="testimonial-author">– Alex P.</p>
+    </div>
+    <div class="testimonial-slide">
+      <p class="testimonial-content">"The perfect protein shake, convenient and high quality."</p>
+      <p class="testimonial-author">– Maria K.</p>
+    </div>
+    <div class="testimonial-slide">
+      <p class="testimonial-content">"I love that it's lactose-free and gluten-free. I drink one every day!"</p>
+      <p class="testimonial-author">– James T.</p>
+    </div>
+  </div>
+</section>
+
+</div>
+</body>
+</html>
